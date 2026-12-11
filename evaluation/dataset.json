@@ -1,0 +1,282 @@
+[
+  {
+    "query_id": "Q001",
+    "query": "Which documents discuss authentication requirements?",
+    "relevant_chunk_ids": ["chunk_auth_guidelines_1", "chunk_auth_guidelines_2", "chunk_auth_guidelines_3", "chunk_db_security_4", "chunk_employee_access_3"],
+    "query_type": "keyword",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q002",
+    "query": "What are the password policy requirements?",
+    "relevant_chunk_ids": ["chunk_auth_guidelines_1", "chunk_auth_guidelines_2", "chunk_db_security_4"],
+    "query_type": "keyword",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q003",
+    "query": "Find all security department policy documents",
+    "relevant_chunk_ids": ["chunk_db_security_1", "chunk_network_security_1", "chunk_incident_response_1"],
+    "query_type": "metadata_filtering",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q004",
+    "query": "What policies were published after June 2025?",
+    "relevant_chunk_ids": ["chunk_cloud_security_1", "chunk_software_dev_1", "chunk_incident_response_1", "chunk_backup_recovery_1"],
+    "query_type": "date_based",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q005",
+    "query": "Summarize the encryption standards in the database security policy",
+    "relevant_chunk_ids": ["chunk_db_security_3", "chunk_db_security_4"],
+    "query_type": "summarization",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q006",
+    "query": "Compare access control recommendations across the security and HR documents",
+    "relevant_chunk_ids": ["chunk_db_security_2", "chunk_employee_access_1", "chunk_employee_access_2", "chunk_employee_access_3"],
+    "query_type": "comparison",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q007",
+    "query": "What are the data retention periods for different data categories?",
+    "relevant_chunk_ids": ["chunk_data_retention_1", "chunk_data_retention_2", "chunk_data_retention_3"],
+    "query_type": "keyword",
+    "access_level": "public"
+  },
+  {
+    "query_id": "Q008",
+    "query": "Which department has the most policy documents?",
+    "relevant_chunk_ids": ["chunk_db_security_1", "chunk_network_security_1", "chunk_incident_response_1", "chunk_auth_guidelines_1"],
+    "query_type": "metadata_filtering",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q009",
+    "query": "What are the firewall rules described in the network security policy?",
+    "relevant_chunk_ids": ["chunk_network_security_2", "chunk_network_security_3"],
+    "query_type": "keyword",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q010",
+    "query": "Describe the incident response classification levels",
+    "relevant_chunk_ids": ["chunk_incident_response_1", "chunk_incident_response_2"],
+    "query_type": "semantic",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q011",
+    "query": "What are the backup RPO and RTO objectives?",
+    "relevant_chunk_ids": ["chunk_backup_recovery_2", "chunk_backup_recovery_3"],
+    "query_type": "keyword",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q012",
+    "query": "Find guidelines about cloud provider selection criteria",
+    "relevant_chunk_ids": ["chunk_cloud_security_1", "chunk_cloud_security_2"],
+    "query_type": "semantic",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q013",
+    "query": "What coding standards are required for software development?",
+    "relevant_chunk_ids": ["chunk_software_dev_1", "chunk_software_dev_2"],
+    "query_type": "keyword",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q014",
+    "query": "How should privileged access be managed according to the HR policy?",
+    "relevant_chunk_ids": ["chunk_employee_access_2", "chunk_employee_access_3"],
+    "query_type": "semantic",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q015",
+    "query": "What are the user rights under the privacy policy?",
+    "relevant_chunk_ids": ["chunk_privacy_policy_2", "chunk_privacy_policy_3"],
+    "query_type": "keyword",
+    "access_level": "public"
+  },
+  {
+    "query_id": "Q016",
+    "query": "Find recent cybersecurity policy documents written by the security department",
+    "relevant_chunk_ids": ["chunk_db_security_1", "chunk_network_security_1", "chunk_incident_response_1", "chunk_auth_guidelines_1"],
+    "query_type": "metadata_filtering",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q017",
+    "query": "What multi-factor authentication options are available?",
+    "relevant_chunk_ids": ["chunk_auth_guidelines_2", "chunk_auth_guidelines_3"],
+    "query_type": "keyword",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q018",
+    "query": "Describe the VPN requirements in the network security policy",
+    "relevant_chunk_ids": ["chunk_network_security_3", "chunk_network_security_4"],
+    "query_type": "semantic",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q019",
+    "query": "What are the CI/CD requirements for software development?",
+    "relevant_chunk_ids": ["chunk_software_dev_3", "chunk_software_dev_4"],
+    "query_type": "keyword",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q020",
+    "query": "Compare incident response procedures with disaster recovery plans",
+    "relevant_chunk_ids": ["chunk_incident_response_3", "chunk_incident_response_4", "chunk_backup_recovery_3", "chunk_backup_recovery_4"],
+    "query_type": "comparison",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q021",
+    "query": "What documents discuss data encryption at rest and in transit?",
+    "relevant_chunk_ids": ["chunk_db_security_3", "chunk_cloud_security_3", "chunk_network_security_2"],
+    "query_type": "semantic",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q022",
+    "query": "Find all public policy documents",
+    "relevant_chunk_ids": ["chunk_data_retention_1", "chunk_privacy_policy_1"],
+    "query_type": "metadata_filtering",
+    "access_level": "public"
+  },
+  {
+    "query_id": "Q023",
+    "query": "What is the process for employee access termination?",
+    "relevant_chunk_ids": ["chunk_employee_access_4", "chunk_employee_access_5"],
+    "query_type": "semantic",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q024",
+    "query": "Summarize all audit logging requirements across documents",
+    "relevant_chunk_ids": ["chunk_db_security_5", "chunk_cloud_security_4", "chunk_network_security_5"],
+    "query_type": "summarization",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q025",
+    "query": "What are the legal compliance requirements for data retention?",
+    "relevant_chunk_ids": ["chunk_data_retention_4", "chunk_data_retention_5", "chunk_privacy_policy_4"],
+    "query_type": "keyword",
+    "access_level": "public"
+  },
+  {
+    "query_id": "Q026",
+    "query": "Find IT department guidelines documents",
+    "relevant_chunk_ids": ["chunk_cloud_security_1", "chunk_backup_recovery_1"],
+    "query_type": "metadata_filtering",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q027",
+    "query": "What wireless security measures are recommended?",
+    "relevant_chunk_ids": ["chunk_network_security_5", "chunk_network_security_6"],
+    "query_type": "keyword",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q028",
+    "query": "How should security incidents be communicated to stakeholders?",
+    "relevant_chunk_ids": ["chunk_incident_response_5", "chunk_incident_response_6"],
+    "query_type": "semantic",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q029",
+    "query": "What documents were published by the Legal department?",
+    "relevant_chunk_ids": ["chunk_data_retention_1", "chunk_privacy_policy_1"],
+    "query_type": "metadata_filtering",
+    "access_level": "public"
+  },
+  {
+    "query_id": "Q030",
+    "query": "Describe the IAM policies for cloud security",
+    "relevant_chunk_ids": ["chunk_cloud_security_3", "chunk_cloud_security_4"],
+    "query_type": "semantic",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q031",
+    "query": "What testing requirements exist for software development and backups?",
+    "relevant_chunk_ids": ["chunk_software_dev_3", "chunk_backup_recovery_2"],
+    "query_type": "comparison",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q032",
+    "query": "Find all documents about network segmentation",
+    "relevant_chunk_ids": ["chunk_network_security_4", "chunk_cloud_security_3"],
+    "query_type": "keyword",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q033",
+    "query": "What are the third-party data sharing policies?",
+    "relevant_chunk_ids": ["chunk_privacy_policy_3", "chunk_privacy_policy_4"],
+    "query_type": "keyword",
+    "access_level": "public"
+  },
+  {
+    "query_id": "Q034",
+    "query": "Summarize the session management requirements",
+    "relevant_chunk_ids": ["chunk_auth_guidelines_4", "chunk_auth_guidelines_5"],
+    "query_type": "summarization",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q035",
+    "query": "What documents discuss database access controls published before July 2025?",
+    "relevant_chunk_ids": ["chunk_db_security_2", "chunk_employee_access_1"],
+    "query_type": "date_based",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q036",
+    "query": "Compare the monitoring approaches across cloud, network, and database security",
+    "relevant_chunk_ids": ["chunk_cloud_security_4", "chunk_network_security_5", "chunk_db_security_5"],
+    "query_type": "comparison",
+    "access_level": "confidential"
+  },
+  {
+    "query_id": "Q037",
+    "query": "What procedures exist for security breach notification?",
+    "relevant_chunk_ids": ["chunk_incident_response_5", "chunk_privacy_policy_5"],
+    "query_type": "semantic",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q038",
+    "query": "Find all restricted access documents from the Security department",
+    "relevant_chunk_ids": ["chunk_incident_response_1"],
+    "query_type": "metadata_filtering",
+    "access_level": "restricted"
+  },
+  {
+    "query_id": "Q039",
+    "query": "What off-site storage requirements exist for backups?",
+    "relevant_chunk_ids": ["chunk_backup_recovery_3", "chunk_backup_recovery_4"],
+    "query_type": "keyword",
+    "access_level": "internal"
+  },
+  {
+    "query_id": "Q040",
+    "query": "Summarize all security policies and their key recommendations",
+    "relevant_chunk_ids": ["chunk_db_security_1", "chunk_network_security_1", "chunk_cloud_security_1", "chunk_incident_response_1", "chunk_auth_guidelines_1"],
+    "query_type": "summarization",
+    "access_level": "restricted"
+  }
+]

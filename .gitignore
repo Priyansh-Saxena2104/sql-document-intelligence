@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+build/
+.vite/
+data/documents/*.pdf
+data/documents/*.docx
+data/documents/*.txt
+data/indexes/*.faiss
+data/indexes/*.pkl
+.DS_Store
+*.egg-info/
+venv/
+.venv/
